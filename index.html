@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luigi's Pizzeria | Auténtica Trattoria Italiana</title>
+  
+  <!-- Tipografías Clásicas Italianas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Archivo de Estilos Externo -->
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <!-- ENCABEZADO Y NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+        <span class="logo-sub">Trattoria & Forno a Legna</span>
+        <span class="logo-main">Luigi's</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Nuestra Historia</a>
+        <a href="#menu">La Carta</a>
+        <a href="#reservaciones">Reservaciones</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCartBtn" aria-label="Abrir carrito">
+          <span>Mi Orden</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECCIÓN HERO (BIENVENIDA) -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-tag">Dal 1954 • Nápoles & Ciudad de México</p>
+      <h1>El Arte de la Verdadera Pizza Napolitana</h1>
+      <p class="hero-desc">
+        Masa madre fermentada por 48 horas, tomates San Marzano D.O.P. y horneada a 485°C en nuestro horno de leña artesanal.
+      </p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Ver La Carta</a>
+        <a href="#reservaciones" class="btn btn-outline">Reservar Mesa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN NUESTRA HISTORIA -->
+  <section id="historia" class="section historia-section">
+    <div class="container historia-grid">
+      <div class="historia-image">
+        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=80" alt="Horno de leña tradicional italiano">
+        <div class="italian-ribbon">
+          <span class="green"></span>
+          <span class="white"></span>
+          <span class="red"></span>
+        </div>
+      </div>
+      <div class="historia-text">
+        <span class="section-subtitle">La Tradizione</span>
+        <h2>Tres generaciones amasando con el corazón</h2>
+        <p>
+          Todo comenzó cuando el Nonno Luigi llegó desde Nápoles con su receta secreta de masa madre y el sueño de compartir el calor de la mesa italiana. En <strong>Luigi's</strong>, cada pizza cuenta una historia de paciencia, ingredientes frescos y respeto por las raíces.
+        </p>
+        <p>
+          Utilizamos únicamente harina tipo "00", mozzarella fior di latte fresca y aceite de oliva extra virgen prensado en frío.
+        </p>
+        <div class="historia-features">
+          <div class="feature-item">
+            <strong>48 Horas</strong>
+            <span>Fermentación natural</span>
+          </div>
+          <div class="feature-item">
+            <strong>485 °C</strong>
+            <span>Horno de piedra y leña</span>
+          </div>
+          <div class="feature-item">
+            <strong>100% D.O.P.</strong>
+            <span>Ingredientes importados</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN MENÚ INTERACTIVO -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Sapori d'Italia</span>
+        <h2>Nuestra Carta</h2>
+        <p>Selecciona tus platillos favoritos para ordenar a domicilio o recoger en sucursal.</p>
+      </div>
+
+      <!-- Filtros de Categoría -->
+      <div class="menu-filters">
+        <button class="filter-btn active" data-filter="todos">Todos</button>
+        <button class="filter-btn" data-filter="clasicas">Pizzas Clásicas</button>
+        <button class="filter-btn" data-filter="especialidades">Especialidades de Luigi</button>
+        <button class="filter-btn" data-filter="entradas">Antipasti y Postres</button>
+      </div>
+
+      <!-- Contenedor Dinámico del Menú -->
+      <div class="menu-grid" id="menuGrid">
+        <!-- Se llena automáticamente mediante scripts.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN RESERVACIONES Y CONTACTO -->
+  <section id="reservaciones" class="section reservas-section">
+    <div class="container reservas-grid">
+      <div class="reservas-info">
+        <span class="section-subtitle">Te Esperamos</span>
+        <h2>Reserva tu mesa en la Trattoria</h2>
+        <p>Disfruta de una velada inolvidable acompañada de nuestra cava de vinos italianos y música acústica los fines de semana.</p>
+        
+        <ul class="contact-list">
+          <li><strong>Dirección:</strong> Calle Roma Norte #142, Col. Juárez</li>
+          <li><strong>Horarios:</strong> Martes a Domingo de 13:00 a 23:00 hrs</li>
+          <li><strong>Teléfono:</strong> +52 (55) 5555-0194</li>
+        </ul>
+      </div>
+
+      <form class="reserva-form" id="reservaForm">
+        <h3>Datos de Reservación</h3>
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" required placeholder="Ej. Marco Rossi">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" required>
+          </div>
+          <div class="form-group">
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="personas">Personas</label>
+            <select id="personas">
+              <option value="2">2 Personas</option>
+              <option value="4">4 Personas</option>
+              <option value="6">6 Personas</option>
+              <option value="8+">8 o más</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" required placeholder="55 1234 5678">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Confirmar Reservación</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>Luigi's Pizzeria</h3>
+        <p>Auténtica cocina tradicional italiana desde 1954.</p>
+      </div>
+      <div class="footer-copy">
+        <p>&copy; 2026 Luigi's Trattoria & Pizzeria. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- DRAWER / MODAL DEL CARRITO DE COMPRAS -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Tu Orden en Luigi's</h3>
+      <button class="close-cart" id="closeCartBtn">&times;</button>
+    </div>
+    
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart-msg">Tu carrito está vacío. ¡Agrega una deliciosa pizza!</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Total a pagar:</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Enviar Orden a Cocina</button>
+    </div>
+  </aside>
+
+  <!-- NOTIFICACIÓN TOAST -->
+  <div class="toast" id="toastNotification"></div>
+
+  <!-- Archivo de Lógica JavaScript Externo -->
+  <script src="js/scripts.js"></script>
+</body>
+</html>
